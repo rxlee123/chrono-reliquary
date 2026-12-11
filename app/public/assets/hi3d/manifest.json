@@ -1,0 +1,52 @@
+{
+  "mode": "hi3d_live",
+  "modelVersion": "v3.0 flash (PBR)",
+  "automatonUrl": "./assets/hi3d/automaton-segmented.glb",
+  "segmentedParts": [
+    {
+      "name": "Clockwork Guardian (6 Semantic Parts)",
+      "url": "./assets/hi3d/automaton-segmented.glb",
+      "bytes": 2210000
+    }
+  ],
+  "reliefUrl": "./assets/hi3d/medallion-web.glb",
+  "reliefDepthUrl": "./assets/hi3d/starmap-relief-depth.png",
+  "shrineUrl": "./assets/hi3d/shrine-web.glb",
+  "toolCalls": [
+    "upload_input (3 concept sheets)",
+    "quote_generation + create_generation (Automaton, v3.0 flash PBR, 7 pts)",
+    "quote_split + create_split (Character Segmentation → 6 parts, 20 pts)",
+    "quote_generation + create_generation (Floating Observatory Shrine, 7 pts)",
+    "quote_generation + create_generation (Star-Map Medallion, 7 pts)",
+    "quote_relief + create_relief (3D Bas-Relief EXR Depth Map, 10 pts)"
+  ],
+  "creditsSpent": 51,
+  "remainingPoints": 254,
+  "tasks": {
+    "automaton": {
+      "task_id": "7ec0b51d390e4a9495042464f78cd9b0",
+      "status": "succeeded",
+      "model_page_url": "https://www.hi3d.ai/3d-model/7ec0b51d390e4a9495042464f78cd9b0"
+    },
+    "split": {
+      "task_id": "cf9f8c45fabf406eaf72ab1e57030260",
+      "status": "succeeded",
+      "model_page_url": "https://www.hi3d.ai/3d-model/cf9f8c45fabf406eaf72ab1e57030260"
+    },
+    "shrine": {
+      "task_id": "6849c31823d445aaa921eb5b5265d651",
+      "status": "succeeded",
+      "model_page_url": "https://www.hi3d.ai/3d-model/6849c31823d445aaa921eb5b5265d651"
+    },
+    "medallion_glb": {
+      "task_id": "de1c97072b9f4705b4de2fe35c9b27dc",
+      "status": "succeeded",
+      "model_page_url": "https://www.hi3d.ai/3d-model/de1c97072b9f4705b4de2fe35c9b27dc"
+    },
+    "relief": {
+      "task_id": "b9e60aaf530d488fac284a6ad0e0f448",
+      "status": "succeeded",
+      "model_page_url": "https://www.hi3d.ai/3d-model/b9e60aaf530d488fac284a6ad0e0f448"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"chrono-reliquary","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build"},"dependencies":{"@types/three":"^0.174.0","three":"^0.174.0","typescript":"^5.7.3","vite":"^6.1.0"},"devDependencies":{"playwright":"^1.66.0"}}

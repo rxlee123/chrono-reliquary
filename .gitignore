@@ -1,0 +1,8 @@
+.secrets/
+.tmp/
+app/node_modules/
+app/dist/
+scripts/__pycache__/
+deliverables/*.mp4
+work-order-*.md
+scout.md
